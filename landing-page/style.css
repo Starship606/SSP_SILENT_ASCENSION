@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #090e10;
+  color: #edf2ef;
+  font-family: system-ui, sans-serif;
+  padding: 32px 16px;
+}
+.landing {
+  max-width: 760px;
+  margin: auto;
+  padding: clamp(16px, 4vw, 32px);
+  background: #131d1e;
+  border: 1px solid #283737;
+  border-radius: 22px;
+}
+.hero {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 14px;
+}
+header { text-align: center; padding: 24px 0; border-bottom: 1px solid #354343; }
+.poster-title {
+  margin: 0 auto;
+  color: #c5d1c9;
+  font-family: "Courier New", monospace;
+  font-weight: 400;
+  line-height: 1.2;
+  max-width: 560px;
+}
+.poster-title span { display: block; }
+.ssp { font-size: clamp(48px, 12vw, 92px); letter-spacing: .22em; padding-left: .22em; }
+.program { font-size: clamp(11px, 2.7vw, 23px); letter-spacing: .22em; }
+.ascension {
+  margin: 10px auto 0;
+  padding-top: 10px;
+  border-top: 2px solid #98544c;
+  font-size: clamp(20px, 5vw, 38px);
+  letter-spacing: .18em;
+}
+.subtitle { margin-top: 5px; font-size: clamp(10px, 2vw, 17px); letter-spacing: .18em; }
+.tagline { margin: 12px 0 0; color: #aebbb8; font-size: clamp(15px, 2.5vw, 21px); }
+.intro { text-align: center; font-size: clamp(17px, 3vw, 24px); line-height: 1.55; margin: 24px 0; }
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 16px; }
+.feature-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.placeholder {
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  border: 1px solid #334747;
+  background: radial-gradient(ellipse at 60% 25%, #314a4c, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0 5px, #ffffff08 5px 6px), #19282b;
+  display: flex;
+  align-items: end;
+  padding: 10px;
+  color: #a2bdb7;
+  font: 600 clamp(8px, 1.6vw, 12px) monospace;
+}
+h2 { font-size: clamp(15px, 2.6vw, 21px); line-height: 1.35; margin: 8px 0 0; font-weight: 550; }
+button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 16px;
+  border: 1px solid #527166;
+  border-radius: 12px;
+  background: #334d43;
+  color: #f2f8f4;
+  font: inherit;
+  font-size: clamp(16px, 3vw, 22px);
+  cursor: pointer;
+}
+button:hover { background: #426254; }
+button:focus-visible { outline: 2px solid #a5d6c4; outline-offset: 3px; }
+footer, #message { color: #aebbb8; font-size: 13px; text-align: center; }
+footer { margin-top: 18px; }
+@media (max-width: 420px) {
+  body { padding: 10px 8px; }
+  .landing { border-radius: 16px; }
+  .features { gap: 12px 10px; }
+}
